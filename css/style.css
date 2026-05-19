@@ -1,0 +1,59 @@
+* {
+	margin: 0;
+	padding: 0;
+}
+
+.containerForm {
+	display: flex;
+	flex-direction: column;
+	justify-content: center;
+	align-items: center;
+	font-size: 1.2rem;
+	padding: 20px;
+}
+
+.containerForm select,
+.containerForm input[type="text"] {
+	width: 100%;
+	max-width: 400px;
+	height: 40px;
+}
+
+.formBox {
+	display: flex;
+	align-items: center;
+	gap: 10px;
+	width: 100%;
+	max-width: 400px;
+	margin-bottom: 10px;
+}
+
+.containerForm input {
+	height: 30px;
+	background-color: rgb(243, 243, 243);
+}
+
+.containerForm option {
+	height: 60px;
+}
+
+.button input {
+	width: 100%;
+	max-width: 400px;
+	height: 45px;
+	background-color: #f3f3f3;
+	border: 1px solid #ccc;
+	border-radius: 4px;
+	cursor: pointer;
+	margin-top: 20px;
+}
+
+.optionsBox {
+	display: flex;
+	flex-direction: column;
+	align-items: flex-start;
+	margin-bottom: 15px;
+}
+
+@media only screen and (max-width: 640px) {
+}

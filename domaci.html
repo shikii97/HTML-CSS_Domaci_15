@@ -1,0 +1,78 @@
+<!doctype html>
+<html>
+	<head>
+		<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+		<link rel="stylesheet" type="text/css" href="css/style.css" />
+		<title>Domaci</title>
+	</head>
+	<body>
+		<form class="containerForm">
+			<div>
+				<label for="Ime">Ime:</label>
+				<div class="formBox">
+					<input id="Ime" type="text" placeholder="Unesite vase ime" required />
+				</div>
+			</div>
+
+			<div>
+				<label for="Adresa">Adresa:</label>
+				<div class="formBox">
+					<input
+						id="Adresa"
+						type="text"
+						placeholder="Unesite vasu adresu"
+						required
+					/>
+				</div>
+			</div>
+
+			<div>
+				<label for="Email">Email:</label>
+				<div class="formBox">
+					<input
+						id="Email"
+						type="text"
+						placeholder="Unesite vas email"
+						required
+					/>
+				</div>
+			</div>
+
+			<div>
+				<label>Odaberite grad:</label>
+				<div class="formBox">
+					<select>
+						<option disabled selected>Izaberite grad</option>
+						<option>Beograd</option>
+						<option>Novi Sad</option>
+						<option>Nis</option>
+						<option>Smederevo</option>
+					</select>
+				</div>
+			</div>
+			<div>
+				<label>Odaberite nacin placanja:</label>
+			</div>
+			<div class="optionsBox">
+				<div class="formBox">
+					<input id="Kreditna" type="radio" name="placanje" required />
+					<label for="Kreditna">Kreditnom karticom</label>
+				</div>
+				<div class="formBox">
+					<input id="Pouzece" type="radio" name="placanje" required />
+					<label for="Pouzece">Pouzećem</label>
+				</div>
+			</div>
+
+			<div class="optionsBox">
+				<div class="formBox">
+					<input id="Subscription" type="checkbox" />
+					<label for="Subscription">Zelim da primam mejlove sa ponudama!</label>
+				</div>
+			</div>
+			<div class="button">
+				<input type="submit" value="Posalji email" />
+			</div>
+		</form>
+	</body>
+</html>
